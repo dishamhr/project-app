@@ -1,58 +1,18 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Tsk Reminder
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+#Deskripsi Apk
+Task Reminder Mahasiswa merupakan aplikasi berbasis web yang dikembangkan menggunakan framework Laravel untuk membantu mahasiswa dalam mengelola, mencatat, dan mengingat tugas perkuliahan. Aplikasi ini dirancang untuk memudahkan mahasiswa dalam memantau tugas, mengatur prioritas, menentukan tenggat waktu (deadline), serta memperoleh notifikasi pengingat secara otomatis sesuai dengan waktu yang telah ditentukan.
 
-## About Laravel
-
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
-
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
-```
-
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+#Fitur Apk
+1. Halan Login dan Regis
+Halaman awal aplikasi digunakan pengguna untuk masuk ke sistem. Pengguna yang belum memiliki akun dapat melakukan registrasi terlebih dahulu.
+2. Dashboard
+Dashboard menampilkan ringkasan tugas mahasiswa, termasuk jumlah tugas yang belum selesai, tugas yang mendekati tenggat waktu, tugas yang telah selesai, dan daftar tugas terdekat.
+3. Daftar Tugas
+Halaman daftar tugas digunakan untuk melihat dan mengelola seluruh tugas yang telah dimasukkan ke dalam aplikasi. Pengguna dapat melakukan penyaringan berdasarkan status pengerjaan dan prioritas tugas.
+4. Tambah Tugas
+Halaman tambah tugas digunakan untuk memasukkan informasi tugas, mata kuliah, dosen, deskripsi, tenggat waktu, tingkat prioritas, dan waktu pengingat.
+5. Kalender Tugas
+Kalender menampilkan jadwal tenggat waktu tugas berdasarkan tanggal sehingga pengguna dapat mengetahui jadwal tugas yang harus diselesaikan.
+6. Notif Pengingat
+Notifikasi memberikan informasi mengenai tugas yang mendekati tenggat waktu sesuai dengan pengaturan pengingat pengguna.
